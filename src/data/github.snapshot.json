@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-20T06:58:32.417Z",
-  "periodStart": "2026-11-13T06:58:32.417Z",
+  "generatedAt": "2026-11-27T08:05:30.316Z",
+  "periodStart": "2026-11-20T08:05:30.316Z",
   "source": "github-trending-weekly",
   "candidates": [
     {
       "repo": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
-      "stars": 13733,
-      "weeklyGrowth": 3468,
+      "stars": 15309,
+      "weeklyGrowth": 1631,
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "topics": [
         "agents",
@@ -21,36 +21,60 @@
         "skills"
       ],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:52:54Z",
-      "pushedAt": "2026-11-20T06:56:32Z"
+      "updatedAt": "2026-11-27T07:49:44Z",
+      "pushedAt": "2026-11-27T07:48:17Z"
     },
     {
       "repo": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "stars": 10814,
-      "weeklyGrowth": 1829,
+      "stars": 13394,
+      "weeklyGrowth": 2619,
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "topics": [],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:52:28Z",
-      "pushedAt": "2026-11-18T05:00:25Z"
+      "updatedAt": "2026-11-27T08:02:49Z",
+      "pushedAt": "2026-11-24T21:51:04Z"
     },
     {
       "repo": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "stars": 9290,
-      "weeklyGrowth": 6858,
+      "stars": 11324,
+      "weeklyGrowth": 2209,
       "description": "Keep your coding agent up to date with the latest web best practices",
       "topics": [],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:54:36Z",
-      "pushedAt": "2026-11-20T06:42:01Z"
+      "updatedAt": "2026-11-27T08:04:21Z",
+      "pushedAt": "2026-11-26T20:24:03Z"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "stars": 4097,
+      "weeklyGrowth": 1165,
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n"
+      ],
+      "language": "TypeScript",
+      "updatedAt": "2026-11-27T08:01:15Z",
+      "pushedAt": "2026-11-27T08:01:28Z"
     },
     {
       "repo": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 54471,
-      "weeklyGrowth": 4492,
+      "stars": 56739,
+      "weeklyGrowth": 2284,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "topics": [
         "agent",
@@ -61,38 +85,38 @@
         "repository-level-context"
       ],
       "language": "Go",
-      "updatedAt": "2026-11-20T06:46:50Z",
-      "pushedAt": "2026-11-20T05:11:18Z"
+      "updatedAt": "2026-11-27T08:05:06Z",
+      "pushedAt": "2026-11-26T02:19:51Z"
     },
     {
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 70996,
-      "weeklyGrowth": 3179,
+      "stars": 75984,
+      "weeklyGrowth": 5090,
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "topics": [
-        "ai-prompts",
-        "ai-skill",
-        "bluesky",
-        "claude",
-        "claude-code",
-        "clawhub",
-        "deep-research",
-        "hackernews",
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
         "instagram",
-        "openclaw",
-        "polymarket",
-        "recency"
+        "llms",
+        "nlp"
       ],
       "language": "Python",
-      "updatedAt": "2026-11-20T06:57:19Z",
-      "pushedAt": "2026-11-20T05:45:47Z"
+      "updatedAt": "2026-11-27T08:03:44Z",
+      "pushedAt": "2026-11-27T06:30:50Z"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 58414,
-      "weeklyGrowth": 3229,
+      "stars": 59543,
+      "weeklyGrowth": 1175,
       "description": "Chrome DevTools for coding agents",
       "topics": [
         "browser",
@@ -105,25 +129,25 @@
         "puppeteer"
       ],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:38:46Z",
-      "pushedAt": "2026-11-20T05:14:01Z"
+      "updatedAt": "2026-11-27T07:58:59Z",
+      "pushedAt": "2026-11-27T05:12:45Z"
     },
     {
       "repo": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
-      "stars": 7302,
-      "weeklyGrowth": 3385,
+      "stars": 8645,
+      "weeklyGrowth": 1381,
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "topics": [],
       "language": "Python",
-      "updatedAt": "2026-11-20T06:47:54Z",
-      "pushedAt": "2026-11-19T16:01:27Z"
+      "updatedAt": "2026-11-27T08:03:14Z",
+      "pushedAt": "2026-11-27T01:42:33Z"
     },
     {
       "repo": "ag-ui-protocol/ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "stars": 20687,
-      "weeklyGrowth": 3455,
+      "stars": 21879,
+      "weeklyGrowth": 1269,
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "topics": [
         "ag-ui-protocol",
@@ -133,47 +157,71 @@
         "ai-agents"
       ],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:39:01Z",
-      "pushedAt": "2026-11-19T22:12:16Z"
+      "updatedAt": "2026-11-27T07:52:01Z",
+      "pushedAt": "2026-11-26T01:43:15Z"
     },
     {
       "repo": "meta/astryx",
       "url": "https://github.com/meta/astryx",
-      "stars": 31111,
-      "weeklyGrowth": 4977,
+      "stars": 33425,
+      "weeklyGrowth": 2519,
       "description": "An open source design system that's fully customizable and agent ready",
       "topics": [],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:56:18Z",
-      "pushedAt": "2026-11-20T06:57:41Z"
+      "updatedAt": "2026-11-27T08:03:24Z",
+      "pushedAt": "2026-11-27T07:56:42Z"
     },
     {
       "repo": "pookjw/HermesEnabler",
       "url": "https://github.com/pookjw/HermesEnabler",
-      "stars": 2263,
-      "weeklyGrowth": 904,
+      "stars": 2554,
+      "weeklyGrowth": 325,
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "topics": [],
       "language": "Objective-C",
-      "updatedAt": "2026-11-20T05:54:03Z",
+      "updatedAt": "2026-11-27T07:58:50Z",
       "pushedAt": "2026-11-19T02:24:27Z"
     },
     {
       "repo": "we-promise/sure",
       "url": "https://github.com/we-promise/sure",
-      "stars": 16769,
-      "weeklyGrowth": 3226,
+      "stars": 18138,
+      "weeklyGrowth": 1430,
       "description": "The personal finance app for everyone (by everyone)",
       "topics": [],
       "language": "Ruby",
-      "updatedAt": "2026-11-20T06:47:41Z",
-      "pushedAt": "2026-11-20T06:07:44Z"
+      "updatedAt": "2026-11-27T07:50:14Z",
+      "pushedAt": "2026-11-27T08:04:49Z"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "stars": 54130,
+      "weeklyGrowth": 704,
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes"
+      ],
+      "language": "Shell",
+      "updatedAt": "2026-11-27T08:01:34Z",
+      "pushedAt": "2026-11-26T17:50:16Z"
     },
     {
       "repo": "dream-num/univer",
       "url": "https://github.com/dream-num/univer",
-      "stars": 30428,
-      "weeklyGrowth": 7248,
+      "stars": 32007,
+      "weeklyGrowth": 1825,
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "topics": [
         "board",
@@ -190,14 +238,14 @@
         "sdk"
       ],
       "language": "TypeScript",
-      "updatedAt": "2026-11-20T06:58:32Z",
-      "pushedAt": "2026-11-20T06:50:54Z"
+      "updatedAt": "2026-11-27T08:05:16Z",
+      "pushedAt": "2026-11-27T07:17:29Z"
     },
     {
       "repo": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "stars": 8488,
-      "weeklyGrowth": 2998,
+      "stars": 11664,
+      "weeklyGrowth": 3229,
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "topics": [
         "agent-skills",
@@ -214,8 +262,8 @@
         "mcp"
       ],
       "language": "Python",
-      "updatedAt": "2026-11-20T06:57:37Z",
-      "pushedAt": "2026-11-20T06:49:11Z"
+      "updatedAt": "2026-11-27T08:03:44Z",
+      "pushedAt": "2026-11-27T07:40:06Z"
     }
   ]
 }
