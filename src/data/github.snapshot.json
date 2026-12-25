@@ -1,178 +1,72 @@
 {
-  "generatedAt": "2026-12-18T05:01:28.479Z",
-  "periodStart": "2026-12-11T05:01:28.479Z",
+  "generatedAt": "2026-12-25T05:42:54.365Z",
+  "periodStart": "2026-12-18T05:42:54.365Z",
   "source": "github-trending-weekly",
   "candidates": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 19361,
-      "weeklyGrowth": 8324,
-      "description": "Autonomous Hacking Agent for Red Team",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "language": "Python",
-      "updatedAt": "2026-12-18T04:58:57Z",
-      "pushedAt": "2026-12-18T03:17:55Z"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars": 19422,
-      "weeklyGrowth": 13305,
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "topics": [],
-      "language": "TypeScript",
-      "updatedAt": "2026-12-18T05:00:50Z",
-      "pushedAt": "2026-12-17T17:50:33Z"
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "stars": 42206,
-      "weeklyGrowth": 6461,
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "topics": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro"
-      ],
-      "language": "JavaScript",
-      "updatedAt": "2026-12-18T04:58:13Z",
-      "pushedAt": "2026-12-18T03:25:08Z"
-    },
-    {
-      "repo": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars": 25637,
-      "weeklyGrowth": 4378,
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm"
-      ],
-      "language": "Python",
-      "updatedAt": "2026-12-18T04:59:58Z",
-      "pushedAt": "2026-12-18T04:27:48Z"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": 21864,
-      "weeklyGrowth": 5835,
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "topics": [],
-      "language": "Rust",
-      "updatedAt": "2026-12-18T04:59:33Z",
-      "pushedAt": "2026-12-18T04:42:30Z"
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars": 95461,
-      "weeklyGrowth": 3418,
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir"
-      ],
-      "language": "TypeScript",
-      "updatedAt": "2026-12-18T04:42:49Z",
-      "pushedAt": "2026-12-17T19:16:06Z"
-    },
-    {
-      "repo": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "stars": 11459,
-      "weeklyGrowth": 2209,
-      "description": "OpenAI Plugins",
-      "topics": [],
-      "language": "JavaScript",
-      "updatedAt": "2026-12-18T04:59:34Z",
-      "pushedAt": "2026-12-18T00:03:26Z"
-    },
-    {
-      "repo": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "stars": 3784,
-      "weeklyGrowth": 940,
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "topics": [
-        "coding-agents",
-        "harness",
-        "minimax"
-      ],
-      "language": "TypeScript",
-      "updatedAt": "2026-12-18T04:41:03Z",
-      "pushedAt": "2026-12-12T13:53:22Z"
-    },
-    {
-      "repo": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "stars": 24146,
-      "weeklyGrowth": 952,
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 12469,
+      "weeklyGrowth": 9476,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "topics": [
         "agent-skills",
-        "ai-agents",
-        "claude",
         "claude-code",
-        "codex",
-        "developer-tools",
-        "llm",
-        "skills",
-        "vibe-coding"
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
       ],
-      "language": "Python",
-      "updatedAt": "2026-12-18T05:00:35Z",
-      "pushedAt": "2026-12-09T21:52:01Z"
+      "language": "TypeScript",
+      "updatedAt": "2026-12-25T05:41:29Z",
+      "pushedAt": "2026-12-19T21:40:49Z"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": 12728,
+      "weeklyGrowth": 2094,
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "language": "C++",
+      "updatedAt": "2026-12-25T05:38:24Z",
+      "pushedAt": "2026-12-23T07:09:17Z"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 14275,
+      "weeklyGrowth": 3757,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript"
+      ],
+      "language": "Rust",
+      "updatedAt": "2026-12-25T05:39:38Z",
+      "pushedAt": "2026-12-25T05:28:19Z"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 72740,
-      "weeklyGrowth": 2256,
+      "stars": 75731,
+      "weeklyGrowth": 3798,
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "topics": [
         "agentic-ai",
@@ -189,92 +83,201 @@
         "claude-code"
       ],
       "language": "HTML",
-      "updatedAt": "2026-12-18T04:58:33Z",
-      "pushedAt": "2026-12-18T04:44:39Z"
+      "updatedAt": "2026-12-25T05:36:58Z",
+      "pushedAt": "2026-12-25T05:37:40Z"
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 273993,
-      "weeklyGrowth": 4257,
-      "description": "The agent that grows with you",
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 10373,
+      "weeklyGrowth": 3416,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topics": [],
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:42:14Z",
+      "pushedAt": "2026-12-24T21:03:44Z"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars": 8087,
+      "weeklyGrowth": 2406,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "topics": [
-        "ai",
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:40:21Z",
+      "pushedAt": "2026-12-18T16:38:38Z"
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "stars": 13092,
+      "weeklyGrowth": 2416,
+      "description": "OpenAI Plugins",
+      "topics": [],
+      "language": "JavaScript",
+      "updatedAt": "2026-12-25T05:39:10Z",
+      "pushedAt": "2026-12-23T20:18:15Z"
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "stars": 36412,
+      "weeklyGrowth": 11887,
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "language": "Rust",
+      "updatedAt": "2026-12-25T05:42:41Z",
+      "pushedAt": "2026-12-25T02:55:09Z"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 43521,
+      "weeklyGrowth": 3183,
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "topics": [
         "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
         "llm",
-        "nous-research"
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
       ],
       "language": "Python",
-      "updatedAt": "2026-12-18T05:01:12Z",
-      "pushedAt": "2026-12-18T04:16:37Z"
+      "updatedAt": "2026-12-25T05:32:21Z",
+      "pushedAt": "2026-12-24T16:55:41Z"
     },
     {
-      "repo": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "stars": 8082,
-      "weeklyGrowth": 2461,
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "topics": [],
-      "language": "C++",
-      "updatedAt": "2026-12-18T04:47:09Z",
-      "pushedAt": "2026-12-18T04:39:18Z"
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "stars": 74594,
-      "weeklyGrowth": 6103,
-      "description": "Hindsight: Agent Memory That Learns",
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
-      ],
-      "language": "Python",
-      "updatedAt": "2026-12-18T04:59:49Z",
-      "pushedAt": "2026-12-17T23:14:30Z"
-    },
-    {
-      "repo": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "stars": 1763,
-      "weeklyGrowth": 506,
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "topics": [],
-      "language": "Python",
-      "updatedAt": "2026-12-18T04:19:11Z",
-      "pushedAt": "2026-12-15T01:59:40Z"
-    },
-    {
-      "repo": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 215546,
-      "weeklyGrowth": 7133,
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 54949,
+      "weeklyGrowth": 3231,
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "topics": [
         "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
         "ai-agents",
-        "claude",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
         "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills"
       ],
-      "language": "JavaScript",
-      "updatedAt": "2026-12-18T04:59:58Z",
-      "pushedAt": "2026-12-14T17:44:57Z"
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:37:28Z",
+      "pushedAt": "2026-12-24T19:20:31Z"
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "stars": 16754,
+      "weeklyGrowth": 2115,
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "topics": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-security-tool",
+        "artificial-intelligence",
+        "ctf-tools",
+        "generative-ai",
+        "hexstrike",
+        "kali-linux"
+      ],
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:42:44Z",
+      "pushedAt": "2026-08-03T14:33:09Z"
+    },
+    {
+      "repo": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "stars": 14515,
+      "weeklyGrowth": 3444,
+      "description": "Rune: Native UI framework",
+      "topics": [],
+      "language": "Rust",
+      "updatedAt": "2026-12-25T05:40:49Z",
+      "pushedAt": "2026-12-25T04:09:17Z"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "stars": 66769,
+      "weeklyGrowth": 1845,
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:42:22Z",
+      "pushedAt": "2026-12-25T03:34:42Z"
+    },
+    {
+      "repo": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "stars": 123934,
+      "weeklyGrowth": 2210,
+      "description": "High performance self-hosted photo and video management solution.",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted"
+      ],
+      "language": "TypeScript",
+      "updatedAt": "2026-12-25T05:39:24Z",
+      "pushedAt": "2026-12-25T02:32:56Z"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars": 13053,
+      "weeklyGrowth": 2487,
+      "description": "the LLM vulnerability scanner",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "language": "Python",
+      "updatedAt": "2026-12-25T05:38:47Z",
+      "pushedAt": "2026-12-22T20:49:28Z"
     }
   ]
 }
